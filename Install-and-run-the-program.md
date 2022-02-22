@@ -28,7 +28,7 @@
 5. Now type in `python3 biogascontrollerapp.py`. Same here, without the quotation marks
 
 # DOWNLOAD dev versions (if you run into a bug, then this may help)
-The process is similar on every operating system, though the installation process for git is different as well as the one for python.
+The process is similar on every operating system, though the installation process for git is different as well as the one for python. You may also download the file as zip from the main page and skip the installation process for git and the git cloning steps.
 ## Installing GIT
 ### GNU/Linux
 1. open a bash terminal
