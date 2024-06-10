@@ -34,3 +34,8 @@ Then you can run the following command to install the missing package:
 `sudo port install [and here now the name of the package it shows is missing, most likely kextstat]`
 3. You may now continue with the step of the guide you ran into this problem.
 4. if you still get another error of the same kind, please install that package as well with step 2 and continue with 3. Repeat until you are done or open an issue if you still don‘t manage to do it.
+
+
+<div id="donate" align="center">
+    <a href="https://store.janishutz.com/donate" target="_blank"><img src="https://store-cdn.janishutz.com/static/support-me.jpg" width="150px"></a>
+</div>
