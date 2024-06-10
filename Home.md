@@ -17,3 +17,8 @@ Features:
 * Highly detailed error resolving instructions directly inside of the app
 * Easy to run: No extra Software required (e.g. Python or similar)
 * Easy to install and uninstall as it has an installer and uninstaller
+
+
+<div id="donate" align="center">
+    <a href="https://store.janishutz.com/donate" target="_blank"><img src="https://store-cdn.janishutz.com/static/support-me.jpg" width="150px"></a>
+</div>
