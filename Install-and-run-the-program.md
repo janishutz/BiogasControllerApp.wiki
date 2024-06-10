@@ -1,3 +1,7 @@
+<div id="donate" align="center">
+    <a href="https://store.janishutz.com/donate" target="_blank"><img src="https://store-cdn.janishutz.com/static/support-me.jpg" width="150px"></a>
+</div>
+
 # Let's download the App!
 
 ## Windows (all versions)
@@ -57,3 +61,8 @@ Now head to the folder you downloaded the file into and extract the archive.
 `cd ./BiogasController`, press tab and then press enter.
 On Windows open your Explorer and navigate into the BiogasControllerApp-VX.X (whereas x is to be replaced with whatever folder‘s in there with that structure). Then click on the bar where you can find the path. Type in „cmd“.
 2. You may start the app by typing `python3 biogascontrollerapp.py`
+
+
+<div id="donate" align="center">
+    <a href="https://store.janishutz.com/donate" target="_blank"><img src="https://store-cdn.janishutz.com/static/support-me.jpg" width="150px"></a>
+</div>
