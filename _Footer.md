@@ -1,1 +1,3 @@
-Copyright 2022 simplePCBuilding. This Project is licensed under the GPL V3 license and as such you may redistribute this app as you see need / fit / want to. You may modify the code and redistribute the app. BUT all of this under one condition: you need to reuse the same license as this project does. If you intend to fork this project, please familiarise yourself with the GNU General Public License V3 before doing so.
+Copyright 2022-2025 [janishutz](https://janishutz.com). 
+
+This Project is licensed under the GPL V3 license and as such, you may redistribute this app as you see need / fit / want to. You may modify the code and redistribute the app. BUT, all of this under one condition: you need to reuse the same license as this project does. If you intend to fork this project, please familiarize yourself with the GNU General Public License V3 before doing so.
