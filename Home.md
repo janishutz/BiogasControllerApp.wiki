@@ -4,19 +4,18 @@
 This app allows you to connect to the Microcontroller that is used in the subject ENATECH!
 
 
-Here you can get a basic overview over the key usage of this app.
-
+This wiki contains articles on the installation and usage of the application
 
 
 Features: 
-* Easily read out the data the Microcontroller used in ENATECH sends
-* Easily change the coefficients for the temperature sonds
-* Easily change the temperature that is set for the controller to heat to
-* Easy to navigate menus and submenus for better organisation
-* (Almost) Bugfree
-* Highly detailed error resolving instructions directly inside of the app
-* Easy to run: No extra Software required (e.g. Python or similar)
-* Easy to install and uninstall as it has an installer and uninstaller
+- Read data the microcontroller in ENATECH sends
+- Configure the microcontroller (Coefficients & Temperature). Old settings will be pre-loaded
+- Focus on code quality and readability as well as stability
+- Tips to resolve errors directly in the app
+- The app is still maintained and as such known issues will be resolved
+- Clean UI focusing on ease of use
+- Documented code so you can more easily understand what is happening
+
 
 
 <div id="donate" align="center">
