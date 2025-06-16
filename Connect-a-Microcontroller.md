@@ -1,12 +1,14 @@
 Since this app supports multiple operating systems, here's a guide on how to connect to a controller on each operating system
 
 
-## Windows 10
+## Windows 10/11
+If this doesn't work, there is an alternate guide below
 1. Plug a converter cable into one of your USB-Ports.
 2. Launch the app and press start. The app will automatically assign a comport
 
 
-## Windows 11
+## Windows (Alternative connect)
+(If the above previous guide doesn't work)
 1. Plug a converter cable into one of your USB-Ports.
 2. Right-click the Windows-Logo, click Device Manager or just search for device manager
 3. Head to this link to download the driver: http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=223&pcid=126
