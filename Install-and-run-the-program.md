@@ -1,3 +1,5 @@
+Thank you for your interest in this application. Scroll to the relevant section for your operating system.
+
 # Downloading
 
 ## Windows (all versions)
